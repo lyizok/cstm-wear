@@ -1,0 +1,28 @@
+:root {
+    /* Палітра кольорів  */
+    --color-bg: #121212;
+    --color-text: #E0E0E0;
+    --color-accent: #4F634E;
+    --color-accent-hover: #5d755c;
+    --color-secondary: #7A2828;
+    --color-muted: #888888;
+    --color-surface: #1a1a1a;   /* фон карток */
+    --color-border: #333333;    /* рамки та лінії */
+
+    /* Типографіка */
+    --font-title: 'Cinzel', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-handwritten: 'Caveat', cursive; /* підписи товарів (специфікація) */
+
+    /* Відступи (крок 8px ) */
+    --step: 8px;
+}
+
+/* Світла тема (перемикач у шапці). Зелена кнопка лишається тією самою */
+[data-bs-theme="light"] {
+    --color-bg: #F7F5F2;
+    --color-text: #1E1E1E;
+    --color-muted: #6B6B6B;
+    --color-surface: #FFFFFF;
+    --color-border: #DDD6CC;
+}
