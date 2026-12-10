@@ -3,7 +3,7 @@
 Адаптивний сайт-каталог одягу в стилі Dark Artistry: кастомний streetwear і базові речі з унікальними принтами.
 Навчальний проєкт з дисципліни «Веб-технології та веб-дизайн», створений під час лабораторних робіт №1–6.
 
-**Опублікований сайт:** https://YOUR-USERNAME.github.io/cstm-wear/
+**Опублікований сайт:** https://lyizok.github.io/cstm-wear/
 
 ## Можливості
 
@@ -44,7 +44,7 @@ cstm-wear/
 ## Запуск на локальному комп'ютері
 
 1. Клонувати репозиторій:
-   `git clone https://github.com/YOUR-USERNAME/cstm-wear.git`
+   `git clone https://github.com/lyizok/cstm-wear.git`
 2. Відкрити теку `cstm-wear` у редакторі коду.
 3. Відкрити файл `index.html` у браузері (збирання не потрібне).
 
