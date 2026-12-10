@@ -1,0 +1,321 @@
+<!-- Хорошко Є. В., 25 листопада 2026 -->
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clothing Catalog. CSTM.WEAR</title>
+    <meta name="description" content="Custom streetwear and basic apparel in Dark Artistry style. Unique and destructive prints.">
+
+    <!-- значок сайту -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+
+    <!-- Open Graph: заголовок і зображення під час поширення посилання -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Clothing Catalog. CSTM.WEAR">
+    <meta property="og:description" content="Custom streetwear and basic apparel in Dark Artistry style. Unique and destructive prints.">
+    <meta property="og:image" content="https://YOUR-USERNAME.github.io/cstm-wear/images/hero-jacket.png">
+    <meta property="og:url" content="https://YOUR-USERNAME.github.io/cstm-wear/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3 (локальні файли) підключається ПЕРШИМ, власні стилі після нього -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- застосовуємо збережену тему до відображення сторінки (без блимання) -->
+    <script>document.documentElement.classList.add('js'); try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-bs-theme', t); } catch (e) {}</script>
+</head>
+<body>
+    <!-- Панель навігації: на вузькому екрані меню ховається під бургер -->
+    <header>
+        <nav class="navbar navbar-expand-md sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <!-- два логотипи: світлий для темної теми, темний для світлої (перемикаються в CSS) -->
+                    <img src="images/logo.png" alt="CSTM.WEAR" height="40" class="logo-dark">
+                    <img src="images/logo-light.jpg" alt="CSTM.WEAR" height="40" class="logo-light">
+                </a>
+
+                <div class="d-flex align-items-center gap-3 order-md-last ms-auto ms-md-3 me-3 me-md-0">
+                <button type="button" class="theme-toggle" aria-label="Switch to light theme">
+                    <svg class="icon-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+                    <svg class="icon-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+                </button>
+                <a href="#order" class="cart-btn position-relative" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count badge rounded-pill position-absolute top-0 start-100 translate-middle d-none">0</span>
+                </a>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                        aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#catalog">Catalog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#delivery">Delivery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Contacts</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Головний банер: контейнер + утиліти відступів; фото під текстом -->
+        <section id="hero-banner" class="container py-3 py-md-4">
+            <div class="hero position-relative overflow-hidden rounded-4 d-flex align-items-center">
+                <div class="hero-image position-absolute top-0 start-0 w-100 h-100 z-n1">
+                    <!-- два фото: темне для темної теми, світле для світлої (перемикаються в CSS) -->
+                    <img src="images/hero-jacket.png" alt="Painted custom leather jacket" class="hero-img-dark w-100 h-100 object-fit-cover">
+                    <img src="images/hero-jacket-light.png" alt="Painted custom leather jacket" class="hero-img-light w-100 h-100 object-fit-cover" loading="lazy">
+                </div>
+
+                <div class="hero-content px-3 px-md-5 py-5">
+                    <p class="hero-eyebrow text-uppercase mb-2">Dark Artistry</p>
+                    <h1 class="hero-title display-5 fw-bold text-uppercase mb-3">Destructive<br>Artistry for the<br>Underground</h1>
+                    <p class="hero-text mb-4">Custom streetwear, artistic chaos, endless possibilities.</p>
+                    <a class="btn btn-primary btn-lg rounded-pill px-4" href="#catalog">Shop the Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Каталог: 2 картки в ряд на телефоні, 3 на планшеті, 4 на комп'ютері -->
+        <section id="catalog" class="container py-5">
+            <h2 class="mb-4 reveal">Catalog</h2>
+
+            <div class="row g-3 g-lg-4">
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <article class="card product-card h-100">
+                        <div class="p-2 pb-0">
+                            <img src="images/complex-tee.jpg" class="card-img-top rounded-3" alt="Green t-shirt with complex white pattern" width="300" height="400">
+                        </div>
+                        <div class="card-body d-flex flex-column p-2 p-md-3">
+                            <h3 class="card-title h5 product-title">Complex Tee</h3>
+                            <p class="card-text small text-muted flex-grow-1">High-quality product featuring intricate complex and details.</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 mt-auto">
+                                <p class="product-price fw-semibold mb-0">$20.00</p>
+                                <button type="button" class="btn btn-add rounded-pill" aria-pressed="false" aria-label="Add Complex Tee to cart">
+                                    <span class="btn-text d-none d-md-inline">ADD TO CART</span>
+                                    <svg class="icon-cart d-md-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <article class="card product-card h-100">
+                        <div class="p-2 pb-0">
+                            <img src="images/dust-dyed-hoodie.jpg" class="card-img-top rounded-3" alt="Grey and pink hoodie with print" width="300" height="400">
+                        </div>
+                        <div class="card-body d-flex flex-column p-2 p-md-3">
+                            <h3 class="card-title h5 product-title">Dust-Dyed Hoodie</h3>
+                            <p class="card-text small text-muted flex-grow-1">Faded dyed dust, a short relentless, panterotice mantes.</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 mt-auto">
+                                <p class="product-price fw-semibold mb-0">$20.00</p>
+                                <button type="button" class="btn btn-add rounded-pill" aria-pressed="false" aria-label="Add Dust-Dyed Hoodie to cart">
+                                    <span class="btn-text d-none d-md-inline">ADD TO CART</span>
+                                    <svg class="icon-cart d-md-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <article class="card product-card h-100">
+                        <div class="p-2 pb-0">
+                            <img src="images/gothic-spike.jpg" class="card-img-top rounded-3" alt="Black t-shirt with gothic spikes" width="300" height="400">
+                        </div>
+                        <div class="card-body d-flex flex-column p-2 p-md-3">
+                            <h3 class="card-title h5 product-title">Gothic Spike</h3>
+                            <p class="card-text small text-muted flex-grow-1">Complex with romantic with gothic spikes, endless artistic details.</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 mt-auto">
+                                <p class="product-price fw-semibold mb-0">$30.00</p>
+                                <button type="button" class="btn btn-add rounded-pill" aria-pressed="false" aria-label="Add Gothic Spike to cart">
+                                    <span class="btn-text d-none d-md-inline">ADD TO CART</span>
+                                    <svg class="icon-cart d-md-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <article class="card product-card h-100">
+                        <div class="p-2 pb-0">
+                            <img src="images/deep-shirt.jpg" class="card-img-top rounded-3" alt="Light shirt with destructive skull print" width="300" height="400">
+                        </div>
+                        <div class="card-body d-flex flex-column p-2 p-md-3">
+                            <h3 class="card-title h5 product-title">Deep Shirt</h3>
+                            <p class="card-text small text-muted flex-grow-1">Deep aesthetics within death clear, destructive skull and chains.</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 mt-auto">
+                                <p class="product-price fw-semibold mb-0">$20.00</p>
+                                <button type="button" class="btn btn-add rounded-pill" aria-pressed="false" aria-label="Add Deep Shirt to cart">
+                                    <span class="btn-text d-none d-md-inline">ADD TO CART</span>
+                                    <svg class="icon-cart d-md-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    <svg class="icon-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="delivery" class="container py-5">
+            <h2 class="mb-4 reveal">Delivery Info</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="table-responsive reveal">
+                        <table class="table align-middle caption-top">
+                            <caption>Shipping costs and delivery times</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Delivery Service</th>
+                                    <th scope="col">Timeframe</th>
+                                    <th scope="col">Cost</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Nova Poshta (Branch)</td>
+                                    <td>1-2 days</td>
+                                    <td>from 70 UAH</td>
+                                </tr>
+                                <tr>
+                                    <td>Nova Poshta (Courier)</td>
+                                    <td>1-3 days</td>
+                                    <td>from 100 UAH</td>
+                                </tr>
+                                <tr>
+                                    <td>International Shipping</td>
+                                    <td>10-21 days</td>
+                                    <td>from $15</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="order" class="container py-5">
+            <h2 class="mb-4 reveal">Checkout</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <form class="row g-3 reveal" action="#" method="post" novalidate>
+                        <div class="col-md-6">
+                            <label for="customer-name" class="form-label">Full Name:</label>
+                            <input type="text" class="form-control" id="customer-name" name="customer_name" placeholder="e.g. Maria" autocomplete="name" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="customer-phone" class="form-label">Phone Number:</label>
+                            <input type="tel" class="form-control" id="customer-phone" name="customer_phone" placeholder="+380..." maxlength="13" autocomplete="tel" aria-describedby="phone-error" required>
+                            <div class="invalid-feedback" id="phone-error">Digits only: +380XXXXXXXXX (12 digits) or 0XXXXXXXXX (10 digits).</div>
+                        </div>
+                        <div class="col-12">
+                            <label for="delivery-method" class="form-label">Delivery Method:</label>
+                            <select class="form-select" id="delivery-method" name="delivery_method">
+                                <option value="np-branch">Nova Poshta (Branch)</option>
+                                <option value="np-courier">Nova Poshta (Courier)</option>
+                                <option value="international">International Shipping</option>
+                            </select>
+                        </div>
+                        <fieldset class="col-12">
+                            <legend class="form-label fs-6">Payment Method:</legend>
+                            <!-- телефон: 2 рядки «кружечок + текст»; від md: в один ряд -->
+                            <div class="d-flex flex-column flex-md-row gap-2 gap-md-5">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="payment_method" id="pay-cash" value="cash" checked>
+                                    <label class="form-check-label" for="pay-cash">Cash on Delivery</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="payment_method" id="pay-card" value="card">
+                                    <label class="form-check-label" for="pay-card">Online by Card</label>
+                                </div>
+                            </div>
+                        </fieldset>
+                        <div class="col-12">
+                            <label for="order-comment" class="form-label">Order Notes:</label>
+                            <textarea class="form-control" id="order-comment" name="order_comment" rows="4" placeholder="Customization requests, sizing details..."></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5">Place Order</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="site-footer border-top">
+        <div class="container py-5 reveal">
+            <div class="row gy-4 text-center text-md-start">
+                <div class="col-12 col-md-4">
+                    <p class="mb-1"><strong>DELIVERY INFO</strong></p>
+                    <p class="mb-0">Delivery domestic, delivery intl.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="mb-1">+380 (93) 234-35-77</p>
+                    <p class="mb-0">info@cstmwear.com</p>
+                </div>
+                <div class="col-12 col-md-4 d-flex justify-content-center justify-content-md-end align-items-start gap-2">
+                    <a href="#" class="social-link d-inline-flex align-items-center justify-content-center border rounded-3" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>
+                    </a>
+                    <a href="#" class="social-link d-inline-flex align-items-center justify-content-center border rounded-3" aria-label="TikTok">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c.4 2.6 2.1 4.1 5 4.3"></path></svg>
+                    </a>
+                    <a href="#" class="social-link d-inline-flex align-items-center justify-content-center border rounded-3" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипти Bootstrap потрібні для бургер-меню (collapse) -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
